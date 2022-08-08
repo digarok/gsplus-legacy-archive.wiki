@@ -64,3 +64,44 @@ $ /Applications/GSplus.app/Contents/MacOS/gsplus
   Note: The final argument, if not a flag, will be tried as a mountable device.
 ```
 
+Run GSplus at least once, find a ROM and save the sample config file. It will be called `.config.gsp` in your home directory. Now you can copy that file and modify the initial disk setup and other parameters and call that config when starting GSplus.
+
+```
+cp ~/.config.gsp ~/.gsplus_gsos.gsp
+
+$ /Applications/GSplus.app/Contents/MacOS/gsplus -config ~/.gsplus_gsos.gsp
+```
+
+You can also run GSplus and specify the disk image as the final parameter.
+
+```
+$ /Applications/GSplus.app/Contents/MacOS/gsplus ~/scratch/APPLE2/GS-OS.po
+```
+
+### Symlink
+It's possible to create a symlink for the GSplus app to simplify commands...
+In this case, we have created a `bin` dir in our home directory, and added that to our `$PATH`
+
+```
+$ ln -s /Applications/GSplus.app/Contents/MacOS/gsplus ~/bin/gsplus
+
+$ gsplus
+  _______  _______    _   
+ |   ____||  _____| _| |_   
+ |  |  __ | |_____ |_   _|   
+ |  | |  ||_____  |  |_|  
+ |  |__| | _____| |   
+ |_______||_______|   
+
+    GSplus v0.14   
+...
+```
+
+## Keyboard Commands
+[still need info here]
+
+`CTRL-CMD-ESC` - launches the DA where you can enter the Control Panel and set options for the IIGS
+`XXXX` - Resets the IIGS ????
+
+
+
