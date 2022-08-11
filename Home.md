@@ -1,3 +1,12 @@
+
+# GSPLUS is broken on all modern OSX (MacOS). Use KEGS on linux.
+
+http://kegs.sourceforge.net/
+
+
+
+
+
 # GSplus Help
 
 ## Installing GSPLUS
