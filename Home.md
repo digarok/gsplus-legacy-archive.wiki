@@ -112,5 +112,6 @@ $ gsplus
 `CTRL-CMD-ESC` - launches the DA where you can enter the Control Panel and set options for the IIGS
 `XXXX` - Resets the IIGS ????
 
+Alt-F4 - Quit
 
 
