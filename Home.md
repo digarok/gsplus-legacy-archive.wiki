@@ -1,6 +1,7 @@
-# GSplus Help
-
 ## Installing GSPLUS
+
+### macOS
+
 Download the zip file. Double click on the GSplus-Install.dmg and drag the GSplus.app file into your Applications directory on your Mac. 
 You can start GSplus by double clicking on the app, when it starts hit F4 on the keyboard and use the arrow keys to navigate and setup your config. You can also run GSplus via the terminal and have a lot more control...
 
