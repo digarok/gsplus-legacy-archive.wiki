@@ -97,11 +97,17 @@ $ gsplus
 ...
 ```
 
-## Keyboard Commands
+## Hotkeys
 
-`F4` - Configuration menu
+TODO check that these do not change across platforms
 
-`Alt-F4` - Quit
+`F3` Screenshot
+`F4` Configuration menu
+`F6` Emulator speed
+`F9` Swap paddles
+`F11` Full screen
+
+`Alt-F4` Quit
 
 `CTRL-CMD-ESC` - launches the DA where you can enter the Control Panel and set options for the IIGS
 
