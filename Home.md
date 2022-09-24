@@ -99,9 +99,9 @@ $ gsplus
 
 ## Keyboard Commands
 
-F4 - Configuration menu
+`F4` - Configuration menu
 
-Alt-F4 - Quit
+`Alt-F4` - Quit
 
 `CTRL-CMD-ESC` - launches the DA where you can enter the Control Panel and set options for the IIGS
 
