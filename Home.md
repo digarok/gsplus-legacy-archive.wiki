@@ -98,11 +98,15 @@ $ gsplus
 ```
 
 ## Keyboard Commands
-[still need info here]
 
-`CTRL-CMD-ESC` - launches the DA where you can enter the Control Panel and set options for the IIGS
-`XXXX` - Resets the IIGS ????
+F4 - Configuration menu
 
 Alt-F4 - Quit
+
+`CTRL-CMD-ESC` - launches the DA where you can enter the Control Panel and set options for the IIGS
+
+`XXXX` - Resets the IIGS ????
+
+
 
 
