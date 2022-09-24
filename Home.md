@@ -5,10 +5,11 @@
 Download the zip file. Double click on the GSplus-Install.dmg and drag the GSplus.app file into your Applications directory on your Mac. 
 You can start GSplus by double clicking on the app, when it starts hit F4 on the keyboard and use the arrow keys to navigate and setup your config.
 
-After downloading and installing (dragging) the GSplus.app into your Applications folder you can run it via terminal.
 
 
 ## Command Line
+
+After downloading and installing (dragging) the GSplus.app into your Applications folder you can run it via terminal.
 
 ```
 $ /Applications/GSplus.app/Contents/MacOS/gsplus
